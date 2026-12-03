@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-03T21:40:24.717Z",
+  "slug": "opawa-automotive",
+  "name": "Opawa Automotive",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Mechanics & car repair",
+    "niche": "mechanics & car repair",
+    "group": "Retail & automotive"
+  },
+  "contact": {
+    "phone": "+6433662988",
+    "email": "info@opawa-automotive.com",
+    "address": "1/11 Opawa Rd, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/100207929517537"
+  },
+  "about": {
+    "overview": "Opawa Automotive offers reliable, affordable WOFs, servicing, and car repairs in Christchurch. WINZ-approved, with free loan cars available",
+    "tagline": "Opawa Automotive Ltd",
+    "services": [
+      "Warrant of Fitness (WOF) Inspections",
+      "Vehicle Servicing",
+      "Repairs & Diagnostics",
+      "Book Your Car In Today!"
+    ]
+  },
+  "before": {
+    "url": "http://www.opawa-automotive.com/",
+    "domain": "opawa-automotive.com",
+    "finalUrl": "https://sites.google.com/opawa-automotive.com/opawa/home",
+    "title": "Opawa Automotive Ltd",
+    "pages": 2,
+    "score": 37,
+    "assessedAt": "2026-12-03T09:29:43.503Z",
+    "issues": [
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      },
+      {
+        "id": "img-alt",
+        "title": "Images missing descriptions",
+        "evidence": "6 of 8 images have no alt text (accessibility and SEO)."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/opawa-automotive/",
+    "repoUrl": "https://github.com/tova-studio/opawa-automotive",
+    "generator": "claude",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-03T21:40:24.717Z"
+  }
+}
